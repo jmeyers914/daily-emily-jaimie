@@ -71,49 +71,64 @@
   ]
  },
  "tiktok": {
-  "updatedAt": "2026-12-25T06:15:00-05:00",
+  "updatedAt": "2026-12-28T06:15:00-05:00",
   "items": [
    {
-    "title": "the #1 christmas wish on tiktok",
-    "body": "someone watched about a thousand christmas wishlist tiktoks, and the most-requested gift was the Oura Ring 5 ($399). merry christmas!!",
-    "url": "https://afterschool.substack.com/p/what-gen-z-wants-for-christmas-2026",
-    "source": "After School"
+    "title": "\"what's your wish for 2027?\"",
+    "views": "1.6M",
+    "body": "the question pops up on screen, then a beat-synced cut to piles of money or a luxe lifestyle. 214 creators this week alone. manifesting.",
+    "url": "https://virlo.ai/trends",
+    "source": "Virlo"
    },
    {
-    "title": "also on every list",
-    "body": "the Shark Depuffi face tool, Rhode's Highlight Milk, and Kayali's vanilla cupcake perfume. the kids want to glow.",
-    "url": "https://afterschool.substack.com/p/what-gen-z-wants-for-christmas-2026",
-    "source": "After School"
+    "title": "\"if y'all ain't matching y'all ain't together\"",
+    "views": "3.9M",
+    "body": "best friends or couples in matching pajamas lip-syncing the line. up almost 3,000% this week. we need matching pjs.",
+    "url": "https://virlo.ai/trends",
+    "source": "Virlo"
    },
    {
-    "title": "a \"We Wish You a Merry Christmas\" cover is exploding",
-    "views": "622K videos",
-    "body": "a cover by neozilla is getting 82K+ new videos a day. it's officially the soundtrack of christmas morning on tiktok.",
-    "url": "https://tokchart.com/tiktok-trending-sounds",
-    "source": "TokChart"
+    "title": "2026 travel wrapped",
+    "views": "1.8M",
+    "body": "a recap of everywhere you went this year, with a little 3D globe showing your flight paths. so cute.",
+    "url": "https://virlo.ai/trends",
+    "source": "Virlo"
+   },
+   {
+    "title": "the Orochimaru evil laugh",
+    "views": "2M",
+    "body": "a high-pitched anime villain laugh used for super petty situations. like when you get the last cookie.",
+    "url": "https://virlo.ai/trends",
+    "source": "Virlo"
    }
   ]
  },
  "coolkids": {
-  "updatedAt": "2026-12-25T06:15:00-05:00",
+  "updatedAt": "2026-12-28T06:15:00-05:00",
   "items": [
    {
-    "title": "\"thriftmas\"",
-    "body": "44% of gen z planned to shop secondhand for the holidays, vs 27% of everyone. vintage gifts are the cool ones now.",
-    "url": "https://relevantmagazine.com/life5/gen-z-is-making-secondhand-christmas-gifts-cool/",
-    "source": "RELEVANT"
+    "title": "gen z's #1 2027 resolution: sleep",
+    "body": "Forbes Health says better sleep is gen z's top resolution for 2027 (25%). overall, everyone's #1 is money.",
+    "url": "https://www.forbes.com/health/mind/new-year-resolutions-survey/",
+    "source": "Forbes Health"
    },
    {
-    "title": "vintage > brand new",
-    "body": "55% of adults in a ThredUp survey said they'd rather get a one-of-a-kind secondhand gift than a new mass-produced one.",
-    "url": "https://relevantmagazine.com/life5/gen-z-is-making-secondhand-christmas-gifts-cool/",
-    "source": "RELEVANT"
+    "title": "resolutions last 3.6 months",
+    "body": "gen z sticks with resolutions for about 3.6 months on average, down from 5. honestly that's still better than me.",
+    "url": "https://www.forbes.com/health/mind/new-year-resolutions-survey/",
+    "source": "Forbes Health"
    },
    {
-    "title": "the under-desk treadmill made the list",
-    "body": "walking pads are a top 10 gen z christmas wish this year. the WFH glow-up.",
-    "url": "https://afterschool.substack.com/p/what-gen-z-wants-for-christmas-2026",
-    "source": "After School"
+    "title": "75% feel family pressure to make one",
+    "body": "3 in 4 gen z feel pressure from family to set resolutions, and 56% feel it from influencers.",
+    "url": "https://www.forbes.com/health/mind/new-year-resolutions-survey/",
+    "source": "Forbes Health"
+   },
+   {
+    "title": "18% will use AI to keep them",
+    "body": "almost 1 in 5 gen z plan to use AI to help them stick to their resolutions this year.",
+    "url": "https://www.forbes.com/health/mind/new-year-resolutions-survey/",
+    "source": "Forbes Health"
    }
   ]
  }
